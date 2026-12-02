@@ -1,0 +1,8 @@
+pages/Index 01-console
+pages/RulesPage 02-rules
+pages/RuleEditPage 03-rule-edit
+pages/TimelinePage 04-timeline
+pages/ConflictPage 05-conflict
+pages/SnapshotsPage 06-snapshots
+pages/SettingsPage 07-settings
+pages/AboutPage 08-about
