@@ -312,7 +312,7 @@ Tests run: 13, Failure: 0, Error: 0, Pass: 13, Ignore: 0
 
 ### 14.1 `enabled` 与 ArkUI 内置属性冲突
 
-- **现象**：`build.sh` 编译失败，`RuleEditPage.ets:67` 报 `Property 'enabled' in type 'RuleEditPage' is not assignable to the same property in base type 'CustomComponent'. Type 'boolean' is not assignable to type '(value: boolean) => CommonAttribute'`。
+- **现象**：`build.sh` 编译失败，当时的 `RuleEditPage.ets:67` 报 `Property 'enabled' in type 'RuleEditPage' is not assignable to the same property in base type 'CustomComponent'. Type 'boolean' is not assignable to type '(value: boolean) => CommonAttribute'`（该行现已改名为 `@State ruleEnabled`）。
 - **定位**：`@State enabled: boolean` 与 `CustomComponent` 继承自 `CommonAttribute` 的 `enabled(value: boolean)` 方法同名；ArkTS 不允许组件状态遮蔽内置属性。
 - **尝试**：先检查是否 import 冲突，再用 `grep -n "enabled"` 确认只有本页字段与 Toggle 绑定；错误指向类属性而不是 Toggle。
 - **解决**：把状态改名为 `ruleEnabled`，同时把 `buildRule()` 中 `enabled: this.enabled` 改为 `enabled: this.ruleEnabled`，Toggle 的 `isOn` 与文本同步改。重新 `build.sh` 得到 `BUILD SUCCESSFUL`。
