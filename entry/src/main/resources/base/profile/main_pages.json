@@ -1,0 +1,12 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/RulesPage",
+    "pages/RuleEditPage",
+    "pages/TimelinePage",
+    "pages/ConflictPage",
+    "pages/SnapshotsPage",
+    "pages/SettingsPage",
+    "pages/AboutPage"
+  ]
+}

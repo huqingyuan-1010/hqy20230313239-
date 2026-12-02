@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "律动 · 智能宿舍自动化编排"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "律动"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "律动"
+    }
+  ]
+}
